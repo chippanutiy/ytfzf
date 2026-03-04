@@ -1,1 +1,1 @@
-Line 1: Initial content
+Line 1: Changed in branch1
